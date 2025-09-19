@@ -1,0 +1,15 @@
+Electronics Shop Inventory Report
+Generated on: 23 March 2024
+-------------------------------------------------------------------------
+| No. | Category       | Name                     | Price    | Quantity |
+-------------------------------------------------------------------------
+| 1   | TV             | Samsung 4K               | 7999.99  | 10       |
+| 2   | Mouse          | Logitech G502            | 299.99   | 20       |
+| 3   | Smartphone     | iPhone 12                | 9999.99  | 5        |
+| 4   | Smartwatch     | Apple Watch Series 6     | 4999.99  | 15       |
+| 5   | Monitor        | Dell 27-inch             | 1999.99  | 10       |
+-------------------------------------------------------------------------
+Summary:
+- Total Number of Devices: 60
+- Total Inventory Value: $230,999.40
+End of Report
